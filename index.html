@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Trends Clothing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Trends</h1>
+  <p>Premium Clothing Brand</p>
+  <div class="cart-box">
+    🛒 Cart: <span id="cart-count">0</span>
+  </div>
+</header>
+
+<section class="products">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+    <h2>Casual T-Shirt</h2>
+    <p>₹499</p>
+    <div class="stars">⭐⭐⭐⭐☆</div>
+    <button onclick="addToCart('T-Shirt',499)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+    <h2>Stylish Hoodie</h2>
+    <p>₹999</p>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <button onclick="addToCart('Hoodie',999)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+    <h2>Denim Jeans</h2>
+    <p>₹1299</p>
+    <div class="stars">⭐⭐⭐⭐☆</div>
+    <button onclick="addToCart('Jeans',1299)">Add to Cart</button>
+  </div>
+
+</section>
+
+<section class="cart-section">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <h3>Total: ₹<span id="total">0</span></h3>
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p>Email: trends@gmail.com</p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<section class="location">
+  <h2>Our Location</h2>
+  <iframe src="https://maps.google.com/maps?q=Pune&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+  <p>© 2026 Trends Clothing</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
